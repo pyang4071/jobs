@@ -15,6 +15,8 @@ import time
 import urllib.request
 from pathlib import Path
 
+from classify import regions_for, role_for
+
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES_FILE = ROOT / "sources.json"
 OUTPUT_FILE = ROOT / "docs" / "jobs.json"
@@ -45,6 +47,7 @@ def parse_simplify_json(text, source):
             "url": item.get("url", ""),
             "date_posted": int(item.get("date_posted") or item.get("date_updated") or NOW),
             "sponsorship": item.get("sponsorship", ""),
+            "category": item.get("category"),
             "source": source,
         })
     return jobs
@@ -158,6 +161,9 @@ def main():
                 continue
             if NOW - job["date_posted"] > MAX_AGE_DAYS * 86400:
                 continue
+            regions = regions_for(job["locations"])
+            if "International" in regions and "US" not in regions:
+                continue  # US jobs only
             key = (norm(job["company"]), norm(job["title"]), norm(job["locations"][0] if job["locations"] else ""))
             if key in merged:
                 existing = merged[key]
@@ -166,6 +172,8 @@ def main():
                 existing["date_posted"] = min(existing["date_posted"], job["date_posted"])
                 continue
             job["sources"] = [job.pop("source")]
+            job["role"] = role_for(job["title"], job.pop("category", None))
+            job["regions"] = regions
             merged[key] = job
             kept += 1
         counts[src["name"]] = {"parsed": len(jobs), "new_unique": kept}
