@@ -1,0 +1,32 @@
+[
+  {
+    "name": "SimplifyJobs",
+    "repo": "https://github.com/SimplifyJobs/New-Grad-Positions",
+    "format": "simplify_json",
+    "url": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json"
+  },
+  {
+    "name": "speedyapply",
+    "repo": "https://github.com/speedyapply/2027-SWE-College-Jobs",
+    "format": "markdown_table",
+    "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/HEAD/NEW_GRAD_USA.md"
+  },
+  {
+    "name": "speedyapply-intl",
+    "repo": "https://github.com/speedyapply/2027-SWE-College-Jobs/blob/main/NEW_GRAD_INTL.md",
+    "format": "markdown_table",
+    "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/HEAD/NEW_GRAD_INTL.md"
+  },
+  {
+    "name": "vanshb03",
+    "repo": "https://github.com/vanshb03/New-Grad-2027",
+    "format": "simplify_json",
+    "url": "https://raw.githubusercontent.com/vanshb03/New-Grad-2027/HEAD/.github/scripts/listings.json"
+  },
+  {
+    "name": "zapply",
+    "repo": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
+    "format": "markdown_table",
+    "url": "https://raw.githubusercontent.com/zapplyjobs/New-Grad-Jobs-2027/HEAD/README.md"
+  }
+]
