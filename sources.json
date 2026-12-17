@@ -22,5 +22,29 @@
     "repo": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
     "format": "markdown_table",
     "url": "https://raw.githubusercontent.com/zapplyjobs/New-Grad-Jobs-2027/HEAD/README.md"
+  },
+  {
+    "name": "speedyapply-AI",
+    "repo": "https://github.com/speedyapply/2027-AI-College-Jobs",
+    "format": "markdown_table",
+    "url": "https://raw.githubusercontent.com/speedyapply/2027-AI-College-Jobs/HEAD/NEW_GRAD_USA.md"
+  },
+  {
+    "name": "zapply-SWE",
+    "repo": "https://github.com/zapplyjobs/New-Grad-Software-Engineering-Jobs-2027",
+    "format": "markdown_table",
+    "url": "https://raw.githubusercontent.com/zapplyjobs/New-Grad-Software-Engineering-Jobs-2027/HEAD/README.md"
+  },
+  {
+    "name": "zapply-DataScience",
+    "repo": "https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027",
+    "format": "markdown_table",
+    "url": "https://raw.githubusercontent.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027/HEAD/README.md"
+  },
+  {
+    "name": "zapply-Hardware",
+    "repo": "https://github.com/zapplyjobs/New-Grad-Hardware-Engineering-Jobs-2027",
+    "format": "markdown_table",
+    "url": "https://raw.githubusercontent.com/zapplyjobs/New-Grad-Hardware-Engineering-Jobs-2027/HEAD/README.md"
   }
 ]
