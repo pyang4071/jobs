@@ -55,7 +55,9 @@ function render(resetPage = true) {
       <td class="src">${esc(j.sources.join(", "))}</td>
       <td><a class="apply" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">Apply</a></td>
     </tr>`).join("");
-  $("more").hidden = list.length <= shown;
+  const left = list.length - shown;
+  $("more").hidden = left <= 0;
+  $("more").textContent = `Show more (${Math.min(PAGE, left).toLocaleString()} of ${left.toLocaleString()} remaining)`;
   updateChips();
   saveFilters();
 }
